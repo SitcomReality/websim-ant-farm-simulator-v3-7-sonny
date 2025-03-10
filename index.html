@@ -1,0 +1,46 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ant Farm Simulator v3.7: Sonny</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ant Farm Simulator v3.7: Sonny</h1>
+        <div class="canvas-container">
+            <canvas id="dirtLayer" width="800" height="600"></canvas>
+            <canvas id="antLayer" width="800" height="600"></canvas>
+            <canvas id="pheromoneLayer" width="800" height="600"></canvas>
+        </div>
+        <div class="controls">
+            <div class="control-group">
+                <button id="playPauseBtn">Pause</button>
+                <div class="speed-control">
+                    <label for="speedSlider">Speed:</label>
+                    <input type="range" id="speedSlider" min="1" max="10" value="5">
+                </div>
+            </div>
+            <div class="control-group">
+                <button id="addFoodBtn">Add Food</button>
+                <button id="togglePheromones">Show Pheromones</button>
+                <button id="resetBtn">Reset Simulation</button>
+            </div>
+            <div class="control-group">
+                <div class="stat">Ants: <span id="antCount">0</span></div>
+                <div class="stat">Food: <span id="foodCount">0</span></div>
+                <div class="stat">Colony Age: <span id="colonyAge">0</span> days</div>
+            </div>
+        </div>
+    </div>
+    <script type="importmap">
+    {
+        "imports": {
+            "simplex-noise": "https://cdn.skypack.dev/simplex-noise@2.4.0"
+        }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

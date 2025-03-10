@@ -1,4 +1,4 @@
-import { createNoise2D } from 'simplex-noise';
+import { createNoise2D } from 'https://cdn.skypack.dev/simplex-noise@4.0.0';
 
 // Setup simulation constants
 const GRID_SIZE = 8;
@@ -935,4 +935,3 @@ antCanvas.addEventListener('click', () => {
 // Initialize and start the simulation
 initializeSimulation();
 requestAnimationFrame(update);
-
